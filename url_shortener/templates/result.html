@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Short URL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Your URL has been shortened!</h2>
+
+<p><b>Original URL</b></p>
+
+<p>{{ original_url }}</p>
+
+<p><b>Short URL</b></p>
+
+<a href="{{ short_url }}">
+{{ short_url }}
+</a>
+
+<br><br>
+
+<a href="/">Shorten Another URL</a>
+
+</div>
+
+</body>
+</html>
